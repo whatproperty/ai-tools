@@ -1,6 +1,6 @@
 # What Property Calculators
 
-Free UK property calculators, plus house prices, rents and yields by area. No sign-in needed. Work out stamp duty, LBTT and LTT, buying costs, buy-to-let mortgages, bridging and refinancing, yields and returns, works and offers, or score a deal's own figures as a buy-to-let, HMO, flip, BRRR or serviced accommodation. Ask about any UK council, town or postcode's prices, rents, yields and landlord rules from What Property's Market Atlas, built on open government data.
+Free UK property calculators, checked deals, and house prices, rents and yields by area. No sign-in. Work out stamp duty, LBTT and LTT, buying costs, buy-to-let mortgages, bridging and refinancing, yields and returns, works and offers, or score a deal's own figures as a buy-to-let, HMO, flip, BRRR or serviced accommodation. Ask about any UK council, town or postcode's prices, rents, yields and landlord rules from What Property's Market Atlas, built on open government data.
 
 Browse the homes for sale that What Property's daily listings scan has already checked and scored Pursue, by place, strategy and price, from its public deal directory.
 
@@ -22,7 +22,7 @@ In Claude Code:
 
 For Cursor, Codex and other tools, see the [repository's README](../../README.md).
 
-Just want the sums or an area's figures? Use What Property Calculators, no account needed. Want a home scored and saved? Use What Property Deal Checker, which includes the calculators too. The other plugin in this repository is `whatproperty` (What Property Deal Checker).
+Just want the sums or an area's figures? Use What Property Calculators, no account needed. Want a home scored and saved? Use What Property, which includes the calculators too. The other plugin in this repository is `whatproperty` (What Property).
 
 - Website: https://www.whatproperty.co.uk/calculators
 - Documentation: https://www.whatproperty.co.uk/docs/mcp

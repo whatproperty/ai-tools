@@ -7,7 +7,7 @@ description: "Work out UK property investment sums with What Property's free cal
 
 # Run a property calculator
 
-This uses the What Property Deal Checker MCP server (whatproperty). The What Property plugin adds it: sign in the first time it asks (in Claude Code, run /mcp). Anywhere else, connect What Property first on its AI tools page: https://www.whatproperty.co.uk/ai-tools
+This uses the What Property MCP server (whatproperty). The What Property plugin adds it: sign in the first time it asks (in Claude Code, run /mcp). Anywhere else, connect What Property first on its AI tools page: https://www.whatproperty.co.uk/ai-tools
 
 Work out a UK property sum with What Property's free calculators. They are free, use no credits and save nothing.
 
@@ -15,6 +15,6 @@ Work out a UK property sum with What Property's free calculators. They are free,
 2. Call run_calculator with the figures I gave, in whole pounds and percentages (5.5 for 5.5%). Leave out what I didn't say rather than guess it: the reply starts those from a typical example and lists them.
 3. Answer my question first, in a sentence or two, from the figures returned. Then tell me which inputs were assumed, so I can give my own, and give me the calculator's url to change them myself.
 4. For a strategy calculator, give its score out of 100 and say it is scored on my figures only, not the home's local evidence.
-5. If I want a real home checked on its local sales, rents, EPC and planning, say What Property Deal Checker does that and saves it to my account. If it is connected, offer its check (1 credit, ask me first); if not, give me https://www.whatproperty.co.uk/ai-assistants to connect it.
+5. If I want a real home checked on its local sales, rents, EPC and planning, say the signed-in What Property server does that and saves it to my account. If it is connected, offer its check (1 credit, ask me first); if not, give me https://www.whatproperty.co.uk/ai-assistants to connect it.
 
 Use What Property's figures, not sums of your own, and say when a figure is missing rather than guess.

@@ -7,7 +7,7 @@ description: "Find UK homes for sale that fit what the user wants a property to 
 
 # Find a property
 
-This uses the What Property Deal Checker MCP server (whatproperty). The What Property plugin adds it: sign in the first time it asks (in Claude Code, run /mcp). Anywhere else, connect What Property first on its AI tools page: https://www.whatproperty.co.uk/ai-tools
+This uses the What Property MCP server (whatproperty). The What Property plugin adds it: sign in the first time it asks (in Claude Code, run /mcp). Anywhere else, connect What Property first on its AI tools page: https://www.whatproperty.co.uk/ai-tools
 
 Find homes for sale that fit what I want a property to do, with What Property's Deal Finder.
 

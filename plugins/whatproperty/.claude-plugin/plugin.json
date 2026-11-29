@@ -19,7 +19,7 @@
     "uk",
     "investing"
   ],
-  "displayName": "What Property Deal Checker",
+  "displayName": "What Property",
   "privacyPolicyUrl": "https://www.whatproperty.co.uk/privacy",
   "skills": "./skills/",
   "mcpServers": "./.mcp.json"

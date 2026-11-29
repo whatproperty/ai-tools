@@ -1,10 +1,10 @@
-# What Property Deal Checker
+# What Property
 
 Finds and scores UK property deals (BTL, HMO, flip, BRRR, SA): search for homes or check a listing. Search homes for sale by goal, place and budget with Deal Finder, or browse the deals What Property's daily listings scan has already checked. Give it a Rightmove, Zoopla or OnTheMarket link, or a home's address and price, and it scores the home as a buy-to-let, HMO, serviced accommodation, flip and BRRR, with a verdict for each (Pursue, Borderline or Avoid) and every figure behind it: EPC, Land Registry sold prices, planning constraints, flood risk, crime and local rents.
 
 It signs in with your What Property account (OAuth, the first time a tool is used). A free account has three checks from AI tools; reading saved checks, the deal sheet, the checked deals, area figures and the calculators are free. It is decision support, not regulated financial advice.
 
-It adds the What Property Deal Checker MCP server (`https://www.whatproperty.co.uk/mcp`) and these skills:
+It adds the What Property MCP server (`https://www.whatproperty.co.uk/mcp`) and these skills:
 
 - **check-property**: Check a UK property deal with What Property: run a check from a listing link or the address, show the headline card and a short summary, and answer questions about it. Use when the user asks to check, analyse or score a property, or pastes a Rightmove, Zoopla or OnTheMarket link.
 - **find-property**: Find UK homes for sale that fit what the user wants a property to do, with What Property's Deal Finder: search in plain words by goal, place, budget and bedrooms, see the homes ranked and tested, and check the best. Use when the user asks to find, search for or suggest a property or deal to buy.
@@ -22,7 +22,7 @@ In Claude Code:
 
 Then run `/mcp` and sign in to What Property when it asks. For Cursor, Codex and other tools, see the [repository's README](../../README.md).
 
-Just want the sums or an area's figures? Use What Property Calculators, no account needed. Want a home scored and saved? Use What Property Deal Checker, which includes the calculators too. The other plugin in this repository is `whatproperty-calculators` (What Property Calculators).
+Just want the sums or an area's figures? Use What Property Calculators, no account needed. Want a home scored and saved? Use What Property, which includes the calculators too. The other plugin in this repository is `whatproperty-calculators` (What Property Calculators).
 
 - Website: https://www.whatproperty.co.uk/ai-assistants
 - Documentation: https://www.whatproperty.co.uk/docs/mcp

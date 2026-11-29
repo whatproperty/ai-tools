@@ -6,7 +6,7 @@
     "url": "https://www.whatproperty.co.uk"
   },
   "metadata": {
-    "description": "What Property's plugins: the Deal Checker and the free Calculators."
+    "description": "What Property's plugins: the full toolkit, signed in, and the free Calculators."
   },
   "plugins": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "whatproperty-calculators",
       "source": "./plugins/whatproperty-calculators",
-      "description": "Free UK property calculators, plus house prices, rents and yields by area. No sign-in needed."
+      "description": "Free UK property calculators, checked deals, and house prices, rents and yields by area. No sign-in."
     }
   ]
 }

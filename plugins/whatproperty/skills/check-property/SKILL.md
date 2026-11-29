@@ -7,7 +7,7 @@ description: "Check a UK property deal with What Property: run a check from a li
 
 # Check a property
 
-This uses the What Property Deal Checker MCP server (whatproperty). The What Property plugin adds it: sign in the first time it asks (in Claude Code, run /mcp). Anywhere else, connect What Property first on its AI tools page: https://www.whatproperty.co.uk/ai-tools
+This uses the What Property MCP server (whatproperty). The What Property plugin adds it: sign in the first time it asks (in Claude Code, run /mcp). Anywhere else, connect What Property first on its AI tools page: https://www.whatproperty.co.uk/ai-tools
 
 Check a UK property deal with What Property and save it to my account.
 

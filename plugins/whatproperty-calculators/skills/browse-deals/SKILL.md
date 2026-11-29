@@ -15,6 +15,6 @@ Show me UK property deals that What Property has already checked, from its deal 
 2. Show me the deals as a short list, best first: the kind of home and its town, the asking price (and any price cut), the score and what it is scored as, and its headline figures. Say how many were found, and give me the directory page for the rest.
 3. Say each was checked on standard investor assumptions, so my own deposit, rate and costs can change the score, and that a listing can sell or change price after it was checked.
 4. For one I like, give me its url: its preview adds the full check, with the address and agent, to my What Property account (the first is free, then each uses a check credit).
-5. If none fit, offer what fits next: a wider place or a higher budget, or a search of every home for sale for my goal, which What Property Deal Checker's Deal Finder does (the find-property skill).
+5. If none fit, offer what fits next: a wider place or a higher budget, or a search of every home for sale for my goal, which the signed-in What Property server's Deal Finder does (the find-property skill).
 
 Use What Property's figures, not estimates of your own, and never guess a deal's address.

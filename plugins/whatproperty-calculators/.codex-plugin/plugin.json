@@ -1,7 +1,7 @@
 {
   "name": "whatproperty-calculators",
   "version": "1.0.0",
-  "description": "Free UK property calculators, plus house prices, rents and yields by area. No sign-in needed.",
+  "description": "Free UK property calculators, checked deals, and house prices, rents and yields by area. No sign-in.",
   "author": {
     "name": "What Property",
     "email": "support@whatproperty.co.uk",
@@ -23,8 +23,8 @@
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "What Property Calculators",
-    "shortDescription": "Free UK property calculators, plus house prices, rents and yields by area. No sign-in needed.",
-    "longDescription": "Free UK property calculators, plus house prices, rents and yields by area. No sign-in needed. Work out stamp duty, LBTT and LTT, buying costs, buy-to-let mortgages, bridging and refinancing, yields and returns, works and offers, or score a deal's own figures as a buy-to-let, HMO, flip, BRRR or serviced accommodation. Ask about any UK council, town or postcode's prices, rents, yields and landlord rules from What Property's Market Atlas, built on open government data.\n\nBrowse the homes for sale that What Property's daily listings scan has already checked and scored Pursue, by place, strategy and price, from its public deal directory.\n\nNothing is saved and nothing about you is kept: the tools are sums on the figures you give, published open data and the public deal directory.",
+    "shortDescription": "Free UK property calculators, checked deals, and house prices, rents and yields by area. No sign-in.",
+    "longDescription": "Free UK property calculators, checked deals, and house prices, rents and yields by area. No sign-in. Work out stamp duty, LBTT and LTT, buying costs, buy-to-let mortgages, bridging and refinancing, yields and returns, works and offers, or score a deal's own figures as a buy-to-let, HMO, flip, BRRR or serviced accommodation. Ask about any UK council, town or postcode's prices, rents, yields and landlord rules from What Property's Market Atlas, built on open government data.\n\nBrowse the homes for sale that What Property's daily listings scan has already checked and scored Pursue, by place, strategy and price, from its public deal directory.\n\nNothing is saved and nothing about you is kept: the tools are sums on the figures you give, published open data and the public deal directory.",
     "developerName": "What Property",
     "category": "Finance",
     "capabilities": [

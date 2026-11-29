@@ -7,7 +7,7 @@ description: "Research a UK area's property market with What Property's Market A
 
 # Research an area
 
-This uses the What Property Deal Checker MCP server (whatproperty). The What Property plugin adds it: sign in the first time it asks (in Claude Code, run /mcp). Anywhere else, connect What Property first on its AI tools page: https://www.whatproperty.co.uk/ai-tools
+This uses the What Property MCP server (whatproperty). The What Property plugin adds it: sign in the first time it asks (in Claude Code, run /mcp). Anywhere else, connect What Property first on its AI tools page: https://www.whatproperty.co.uk/ai-tools
 
 Tell me about a UK area's property market with What Property's Market Atlas. It is free and uses no credits.
 
