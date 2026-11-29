@@ -1,6 +1,6 @@
 {
   "name": "whatproperty-calculators",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Free UK property calculators, checked deals, and house prices, rents and yields by area. No sign-in.",
   "author": {
     "name": "What Property",
@@ -24,7 +24,7 @@
   "interface": {
     "displayName": "What Property Calculators",
     "shortDescription": "Free UK property calculators, checked deals, and house prices, rents and yields by area. No sign-in.",
-    "longDescription": "Free UK property calculators, checked deals, and house prices, rents and yields by area. No sign-in. Work out stamp duty, LBTT and LTT, buying costs, buy-to-let mortgages, bridging and refinancing, yields and returns, works and offers, or score a deal's own figures as a buy-to-let, HMO, flip, BRRR or serviced accommodation. Ask about any UK council, town or postcode's prices, rents, yields and landlord rules from What Property's Market Atlas, built on open government data.\n\nBrowse the homes for sale that What Property's daily listings scan has already checked and scored Pursue, by place, strategy and price, from its public deal directory.\n\nNothing is saved and nothing about you is kept: the tools are sums on the figures you give, published open data and the public deal directory.",
+    "longDescription": "Free UK property calculators, checked deals, and house prices, rents and yields by area. No sign-in. Work out stamp duty, LBTT and LTT, buying costs, buy-to-let mortgages, bridging and refinancing, yields and returns, works and offers, or score a deal's own figures as a buy-to-let, HMO, flip, BRRR or serviced accommodation. Ask about any UK council, town or postcode's prices, rents, yields and landlord rules from What Property's Market Atlas, built on open government data.\n\nBrowse the homes for sale that What Property's daily listings scan has already checked and scored Pursue, by place, strategy and price, from its public deal directory.\n\nNothing is saved and nothing about you is kept: the tools are sums on the figures you give, published open data and the public deal directory. The results are decision support, not professional financial, tax or mortgage advice.",
     "developerName": "What Property",
     "category": "Finance",
     "capabilities": [

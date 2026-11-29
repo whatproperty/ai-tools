@@ -4,7 +4,7 @@ Free UK property calculators, checked deals, and house prices, rents and yields 
 
 Browse the homes for sale that What Property's daily listings scan has already checked and scored Pursue, by place, strategy and price, from its public deal directory.
 
-Nothing is saved and nothing about you is kept: the tools are sums on the figures you give, published open data and the public deal directory.
+Nothing is saved and nothing about you is kept: the tools are sums on the figures you give, published open data and the public deal directory. The results are decision support, not professional financial, tax or mortgage advice.
 
 It adds the What Property Calculators MCP server (`https://www.whatproperty.co.uk/mcp/calculators`) and these skills:
 
