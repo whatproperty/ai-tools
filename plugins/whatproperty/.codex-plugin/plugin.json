@@ -1,0 +1,46 @@
+{
+  "name": "whatproperty",
+  "version": "1.0.0",
+  "description": "Check UK property deals with What Property: score a home from a listing link or the facts, find homes for sale by what you want them to do, research an area, and ask about your saved checks.",
+  "author": {
+    "name": "What Property",
+    "email": "support@whatproperty.co.uk",
+    "url": "https://www.whatproperty.co.uk"
+  },
+  "homepage": "https://www.whatproperty.co.uk/ai-assistants",
+  "repository": "https://github.com/whatproperty/ai-tools",
+  "license": "MIT",
+  "keywords": [
+    "property",
+    "real-estate",
+    "buy-to-let",
+    "hmo",
+    "brrr",
+    "uk",
+    "investing"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "What Property Deal Checker",
+    "shortDescription": "Check UK property deals with What Property: score a home from a listing link or the facts, find homes for sale by what you want them to do, research an area, and ask about your saved checks.",
+    "longDescription": "Finds and scores UK property deals (BTL, HMO, flip, BRRR, SA): search for homes or check a listing. Search homes for sale by goal, place and budget with Deal Finder, or browse the deals What Property's daily listings scan has already checked. Give it a Rightmove, Zoopla or OnTheMarket link, or a home's address and price, and it scores the home as a buy-to-let, HMO, serviced accommodation, flip and BRRR, with a verdict for each (Pursue, Borderline or Avoid) and every figure behind it: EPC, Land Registry sold prices, planning constraints, flood risk, crime and local rents.\n\nIt signs in with your What Property account (OAuth, the first time a tool is used). A free account has three checks from AI tools; reading saved checks, the deal sheet, the checked deals, area figures and the calculators are free. It is decision support, not regulated financial advice.",
+    "developerName": "What Property",
+    "category": "Finance",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://www.whatproperty.co.uk/ai-assistants",
+    "privacyPolicyURL": "https://www.whatproperty.co.uk/privacy",
+    "termsOfServiceURL": "https://www.whatproperty.co.uk/terms",
+    "defaultPrompt": [
+      "Is this a good buy-to-let? (paste a Rightmove, Zoopla or OnTheMarket link)",
+      "Find a 3-bed buy-to-let around Sunderland under £120k",
+      "What are rents and yields like in Leeds for a 2-bed flat?"
+    ],
+    "brandColor": "#131A1F",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}

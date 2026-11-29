@@ -1,0 +1,26 @@
+---
+name: check-property
+description: "Check a UK property deal with What Property: run a check from a listing link or the address, show the headline card and a short summary, and answer questions about it. Use when the user asks to check, analyse or score a property, or pastes a Rightmove, Zoopla or OnTheMarket link."
+---
+
+<!-- Written by `pnpm run ai-tools:sync` from src/lib/mcp-prompts.ts. Edit it there. -->
+
+# Check a property
+
+This uses the What Property Deal Checker MCP server (whatproperty). The What Property plugin adds it: sign in the first time it asks (in Claude Code, run /mcp). Anywhere else, connect What Property first on its AI tools page: https://www.whatproperty.co.uk/ai-tools
+
+Check a UK property deal with What Property and save it to my account.
+
+1. If I have not given a property, ask me for a listing link (Rightmove, Zoopla, OnTheMarket or an estate agent's own page), or the address. Ask for nothing else up front: the asking price is optional, and without it the home is checked at its estimated value, which the reply explains. If I give an address without its postcode, call find_address with it and the town (free): when one home matches exactly, go on with it and name it in a few words, ask me which when several do, and ask for the postcode when none does. If I have just passed a home for sale (in a car, say), call nearby_listings with where I am now and my heading (free), tell me briefly about the home or homes it finds, and offer the full investment breakdown from its listingUrl. If I ask you to find homes for sale (a 3-bed terraced house in Sunderland city centre, say), call nearby_listings once with a postcode there, or its first half, and what I asked for as filters (bedrooms or minBedrooms and maxBedrooms, propertyType, maxPrice, and excludeSstc when I want homes not yet sold): it gives the nearest five that match, so list them for me and ask which to check. Without a link, pass on any other facts I give: type, bedrooms, bathrooms, floor area, EPC, tenure, condition, a rent I know or a works budget. A link's check takes its facts from the listing, so if I give figures of my own with a link, say so and offer to run it from the facts instead.
+2. Tell me in a few words that the check uses 1 credit, and wait for me to agree. Don't tell me how many credits I have left unless I ask (get_account says), or run_check says I have none, when you tell me when they renew.
+3. Call run_check with the link or the facts, and a new random idempotencyKey. When you are speaking to me rather than showing me things (in a car, say), send image: false: the check comes back sooner, without the card.
+   - running: tell me in a few words that it's still checking, then call run_check again with only the same idempotencyKey (and image: false again when speaking), until it finishes. Spoken, each call answers within about 5 seconds: call again straight away, and say it's still checking only every third time or so. This never runs or charges a second check.
+   - already_checked: I checked this home in the last week. Show me that result, and ask whether I want a fresh check (force: true, 1 credit).
+   - confirm_facts: the EPC register has no record of the home, and its neighbours don't show its type. Ask me for it in one line, then call run_check again with it. No credit is used until then.
+   - confirm_address: no home at the postcode has that address, and the nearest are a letter or two out (a postcode or street misheard, say). Ask me in one line which I meant, then call run_check again with its postcode and addressLine1. No credit is used until then. When the reply has addressCorrected instead, it checked the one home a letter out from what I said: tell me which home in a few words.
+   - listing_removed: the listing has been taken down, so the home is sold or withdrawn. Tell me in a sentence and offer another home: don't ask me for its address or price. No credit is used.
+   - needs_manual: if the listing says the home is under offer or sold subject to contract, tell me and ask whether to check it anyway. Otherwise ask me only for what it lacks. Then run it from the known facts, not the link, with a new idempotencyKey.
+   - needs_details: ask me only for what it names, then call again.
+   - Don't ask me for a home's type, bedrooms or floor area before a check: when I leave them out, run_check takes them from the EPC register. If the reply says it took them, mention that in a few words, and that the result page changes them.
+4. A finished check comes back with its headline card image, which I see with the result, so don't fetch it again. Under it, give me a short summary: the lead strategy, its score and verdict, the line on why, and the key figures. Spoken, keep it to two or three sentences, and don't count on my seeing a card. Then offer me the full check at its url: on a screen, give me the link; spoken (in a car, say), ask whether to open it on my screen, and open it if I say yes. Only if the reply says the card is not ready yet, call get_check_image once for it.
+5. Offer to go deeper. Answer my questions with get_check and its sections (costs, stress, market, risks, score, area, property), using What Property's figures, not estimates of your own. To gather fresh evidence for a saved check, use reanalyse_check (1 credit, ask me first).

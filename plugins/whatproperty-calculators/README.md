@@ -1,0 +1,31 @@
+# What Property Calculators
+
+Free UK property calculators, plus house prices, rents and yields by area. No sign-in needed. Work out stamp duty, LBTT and LTT, buying costs, buy-to-let mortgages, bridging and refinancing, yields and returns, works and offers, or score a deal's own figures as a buy-to-let, HMO, flip, BRRR or serviced accommodation. Ask about any UK council, town or postcode's prices, rents, yields and landlord rules from What Property's Market Atlas, built on open government data.
+
+Browse the homes for sale that What Property's daily listings scan has already checked and scored Pursue, by place, strategy and price, from its public deal directory.
+
+Nothing is saved and nothing about you is kept: the tools are sums on the figures you give, published open data and the public deal directory.
+
+It adds the What Property Calculators MCP server (`https://www.whatproperty.co.uk/mcp/calculators`) and these skills:
+
+- **browse-deals**: Show UK homes for sale that What Property's daily listings scan has already checked in full and scored Pursue, by place, strategy and budget, from its public deal directory. Use when the user asks for property deals, investment properties or below-market homes for sale, or what deals there are in a place.
+- **property-calculators**: Work out UK property investment sums with What Property's free calculators: stamp duty, LBTT and LTT, buying costs, buy-to-let mortgages, bridging and refinancing, yields and returns, works, offers and developments, or score a deal's figures as a buy-to-let, HMO, flip, BRRR or serviced accommodation. Use when the user asks to calculate or work out the figures on a property or deal.
+- **area-market**: Research a UK area's property market with What Property's Market Atlas: prices by type, rents by bedrooms, yields, price growth, towns and postcode districts, the housing allowance and landlord rules, or rank councils on one figure. Use when the user asks about house prices, rents, yields or the market in a place, or where to invest.
+
+## Install
+
+In Claude Code:
+
+```
+/plugin install whatproperty-calculators --marketplace whatproperty/ai-tools
+```
+
+For Cursor, Codex and other tools, see the [repository's README](../../README.md).
+
+Just want the sums or an area's figures? Use What Property Calculators, no account needed. Want a home scored and saved? Use What Property Deal Checker, which includes the calculators too. The other plugin in this repository is `whatproperty` (What Property Deal Checker).
+
+- Website: https://www.whatproperty.co.uk/calculators
+- Documentation: https://www.whatproperty.co.uk/docs/mcp
+- Privacy policy: https://www.whatproperty.co.uk/privacy
+- Terms: https://www.whatproperty.co.uk/terms
+- Support: support@whatproperty.co.uk

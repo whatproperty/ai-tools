@@ -1,0 +1,26 @@
+{
+  "$schema": "https://code.claude.com/schemas/marketplace.json",
+  "name": "whatproperty",
+  "description": "What Property's plugins: the Deal Checker and the free Calculators.",
+  "owner": {
+    "name": "What Property",
+    "email": "support@whatproperty.co.uk",
+    "url": "https://www.whatproperty.co.uk"
+  },
+  "plugins": [
+    {
+      "name": "whatproperty",
+      "source": "./plugins/whatproperty",
+      "description": "Check UK property deals with What Property: score a home from a listing link or the facts, find homes for sale by what you want them to do, research an area, and ask about your saved checks.",
+      "version": "1.0.0",
+      "category": "finance"
+    },
+    {
+      "name": "whatproperty-calculators",
+      "source": "./plugins/whatproperty-calculators",
+      "description": "Free UK property calculators, plus house prices, rents and yields by area. No sign-in needed.",
+      "version": "1.0.0",
+      "category": "finance"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "whatproperty-calculators",
+  "version": "1.0.0",
+  "description": "Free UK property calculators, plus house prices, rents and yields by area. No sign-in needed.",
+  "author": {
+    "name": "What Property",
+    "email": "support@whatproperty.co.uk",
+    "url": "https://www.whatproperty.co.uk"
+  },
+  "homepage": "https://www.whatproperty.co.uk/calculators",
+  "repository": "https://github.com/whatproperty/ai-tools",
+  "license": "MIT",
+  "keywords": [
+    "property",
+    "real-estate",
+    "stamp-duty",
+    "mortgage",
+    "rental-yield",
+    "uk",
+    "calculator"
+  ],
+  "displayName": "What Property Calculators",
+  "privacyPolicyUrl": "https://www.whatproperty.co.uk/privacy",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

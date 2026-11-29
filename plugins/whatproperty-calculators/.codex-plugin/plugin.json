@@ -1,0 +1,45 @@
+{
+  "name": "whatproperty-calculators",
+  "version": "1.0.0",
+  "description": "Free UK property calculators, plus house prices, rents and yields by area. No sign-in needed.",
+  "author": {
+    "name": "What Property",
+    "email": "support@whatproperty.co.uk",
+    "url": "https://www.whatproperty.co.uk"
+  },
+  "homepage": "https://www.whatproperty.co.uk/calculators",
+  "repository": "https://github.com/whatproperty/ai-tools",
+  "license": "MIT",
+  "keywords": [
+    "property",
+    "real-estate",
+    "stamp-duty",
+    "mortgage",
+    "rental-yield",
+    "uk",
+    "calculator"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "What Property Calculators",
+    "shortDescription": "Free UK property calculators, plus house prices, rents and yields by area. No sign-in needed.",
+    "longDescription": "Free UK property calculators, plus house prices, rents and yields by area. No sign-in needed. Work out stamp duty, LBTT and LTT, buying costs, buy-to-let mortgages, bridging and refinancing, yields and returns, works and offers, or score a deal's own figures as a buy-to-let, HMO, flip, BRRR or serviced accommodation. Ask about any UK council, town or postcode's prices, rents, yields and landlord rules from What Property's Market Atlas, built on open government data.\n\nBrowse the homes for sale that What Property's daily listings scan has already checked and scored Pursue, by place, strategy and price, from its public deal directory.\n\nNothing is saved and nothing about you is kept: the tools are sums on the figures you give, published open data and the public deal directory.",
+    "developerName": "What Property",
+    "category": "Finance",
+    "capabilities": [
+      "Read"
+    ],
+    "websiteURL": "https://www.whatproperty.co.uk/calculators",
+    "privacyPolicyURL": "https://www.whatproperty.co.uk/privacy",
+    "termsOfServiceURL": "https://www.whatproperty.co.uk/terms",
+    "defaultPrompt": [
+      "How much stamp duty on a £180,000 second home?",
+      "Work out the yield on a £95,000 terrace let at £650 a month",
+      "Where do terraces yield most in the North West under £150k?"
+    ],
+    "brandColor": "#131A1F",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}

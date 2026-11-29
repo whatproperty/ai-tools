@@ -1,0 +1,26 @@
+{
+  "name": "whatproperty",
+  "version": "1.0.0",
+  "description": "Check UK property deals with What Property: score a home from a listing link or the facts, find homes for sale by what you want them to do, research an area, and ask about your saved checks.",
+  "author": {
+    "name": "What Property",
+    "email": "support@whatproperty.co.uk",
+    "url": "https://www.whatproperty.co.uk"
+  },
+  "homepage": "https://www.whatproperty.co.uk/ai-assistants",
+  "repository": "https://github.com/whatproperty/ai-tools",
+  "license": "MIT",
+  "keywords": [
+    "property",
+    "real-estate",
+    "buy-to-let",
+    "hmo",
+    "brrr",
+    "uk",
+    "investing"
+  ],
+  "displayName": "What Property Deal Checker",
+  "privacyPolicyUrl": "https://www.whatproperty.co.uk/privacy",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

@@ -1,0 +1,31 @@
+# What Property Deal Checker
+
+Finds and scores UK property deals (BTL, HMO, flip, BRRR, SA): search for homes or check a listing. Search homes for sale by goal, place and budget with Deal Finder, or browse the deals What Property's daily listings scan has already checked. Give it a Rightmove, Zoopla or OnTheMarket link, or a home's address and price, and it scores the home as a buy-to-let, HMO, serviced accommodation, flip and BRRR, with a verdict for each (Pursue, Borderline or Avoid) and every figure behind it: EPC, Land Registry sold prices, planning constraints, flood risk, crime and local rents.
+
+It signs in with your What Property account (OAuth, the first time a tool is used). A free account has three checks from AI tools; reading saved checks, the deal sheet, the checked deals, area figures and the calculators are free. It is decision support, not regulated financial advice.
+
+It adds the What Property Deal Checker MCP server (`https://www.whatproperty.co.uk/mcp`) and these skills:
+
+- **check-property**: Check a UK property deal with What Property: run a check from a listing link or the address, show the headline card and a short summary, and answer questions about it. Use when the user asks to check, analyse or score a property, or pastes a Rightmove, Zoopla or OnTheMarket link.
+- **find-property**: Find UK homes for sale that fit what the user wants a property to do, with What Property's Deal Finder: search in plain words by goal, place, budget and bedrooms, see the homes ranked and tested, and check the best. Use when the user asks to find, search for or suggest a property or deal to buy.
+- **area-market**: Research a UK area's property market with What Property's Market Atlas: prices by type, rents by bedrooms, yields, price growth, towns and postcode districts, the housing allowance and landlord rules, or rank councils on one figure. Use when the user asks about house prices, rents, yields or the market in a place, or where to invest.
+- **browse-deals**: Show UK homes for sale that What Property's daily listings scan has already checked in full and scored Pursue, by place, strategy and budget, from its public deal directory. Use when the user asks for property deals, investment properties or below-market homes for sale, or what deals there are in a place.
+- **property-calculators**: Work out UK property investment sums with What Property's free calculators: stamp duty, LBTT and LTT, buying costs, buy-to-let mortgages, bridging and refinancing, yields and returns, works, offers and developments, or score a deal's figures as a buy-to-let, HMO, flip, BRRR or serviced accommodation. Use when the user asks to calculate or work out the figures on a property or deal.
+
+## Install
+
+In Claude Code:
+
+```
+/plugin install whatproperty --marketplace whatproperty/ai-tools
+```
+
+Then run `/mcp` and sign in to What Property when it asks. For Cursor, Codex and other tools, see the [repository's README](../../README.md).
+
+Just want the sums or an area's figures? Use What Property Calculators, no account needed. Want a home scored and saved? Use What Property Deal Checker, which includes the calculators too. The other plugin in this repository is `whatproperty-calculators` (What Property Calculators).
+
+- Website: https://www.whatproperty.co.uk/ai-assistants
+- Documentation: https://www.whatproperty.co.uk/docs/mcp
+- Privacy policy: https://www.whatproperty.co.uk/privacy
+- Terms: https://www.whatproperty.co.uk/terms
+- Support: support@whatproperty.co.uk

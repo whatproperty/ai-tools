@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "whatproperty": {
+      "type": "http",
+      "url": "https://www.whatproperty.co.uk/mcp"
+    }
+  }
+}

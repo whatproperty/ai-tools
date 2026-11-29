@@ -1,0 +1,32 @@
+{
+  "name": "whatproperty",
+  "interface": {
+    "displayName": "What Property"
+  },
+  "plugins": [
+    {
+      "name": "whatproperty",
+      "source": {
+        "source": "local",
+        "path": "./plugins/whatproperty"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Finance"
+    },
+    {
+      "name": "whatproperty-calculators",
+      "source": {
+        "source": "local",
+        "path": "./plugins/whatproperty-calculators"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Finance"
+    }
+  ]
+}
