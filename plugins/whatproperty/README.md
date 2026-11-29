@@ -4,6 +4,8 @@ Finds and scores UK property deals (BTL, HMO, flip, BRRR, SA): search for homes 
 
 It signs in with your What Property account (OAuth, the first time a tool is used). A free account has three checks from AI tools; reading saved checks, the deal sheet, the checked deals, area figures and the calculators are free. It is decision support, not regulated financial advice.
 
+What Property's own promotion: when an account's free checks are used, or a tool is on a paid plan, the reply says so and links to What Property's free trial and plans. There are no affiliate links or third-party adverts.
+
 It adds the What Property MCP server (`https://www.whatproperty.co.uk/mcp`) and these skills:
 
 - **check-property**: Check a UK property deal with What Property: run a check from a listing link or the address, show the headline card and a short summary, and answer questions about it. Use when the user asks to check, analyse or score a property, or pastes a Rightmove, Zoopla or OnTheMarket link.
