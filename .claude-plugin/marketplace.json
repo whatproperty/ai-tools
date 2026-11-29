@@ -12,14 +12,14 @@
       "name": "whatproperty",
       "source": "./plugins/whatproperty",
       "description": "Check UK property deals with What Property: score a home from a listing link or the facts, find homes for sale by what you want them to do, research an area, and ask about your saved checks.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "category": "finance"
     },
     {
       "name": "whatproperty-calculators",
       "source": "./plugins/whatproperty-calculators",
       "description": "Free UK property calculators, checked deals, and house prices, rents and yields by area. No sign-in.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "category": "finance"
     }
   ]
