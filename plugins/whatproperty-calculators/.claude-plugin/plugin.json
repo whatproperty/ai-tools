@@ -21,6 +21,9 @@
   ],
   "displayName": "What Property Calculators",
   "privacyPolicyUrl": "https://www.whatproperty.co.uk/privacy",
+  "supportUrl": "https://www.whatproperty.co.uk/contact",
+  "documentationUrl": "https://www.whatproperty.co.uk/docs/mcp",
+  "termsOfServiceUrl": "https://www.whatproperty.co.uk/terms",
   "skills": "./skills/",
   "mcpServers": "./.mcp.json"
 }
