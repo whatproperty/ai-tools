@@ -4,8 +4,8 @@ Plugins for [What Property](https://www.whatproperty.co.uk), the UK property inv
 
 | Plugin | MCP server | Sign-in | Skills |
 | --- | --- | --- | --- |
-| [`whatproperty`](plugins/whatproperty) | What Property, `https://www.whatproperty.co.uk/mcp` | Your What Property account (OAuth); 3 free checks | check-property, find-property, area-market, browse-deals, property-calculators |
-| [`whatproperty-calculators`](plugins/whatproperty-calculators) | What Property Calculators, `https://www.whatproperty.co.uk/mcp/calculators` | None | browse-deals, property-calculators, area-market |
+| [`whatproperty`](plugins/whatproperty) | What Property, `https://www.whatproperty.co.uk/mcp` | Your What Property account (OAuth); 3 free checks | check-property, find-property, area-market, comparables, licensing, browse-deals, property-calculators |
+| [`whatproperty-calculators`](plugins/whatproperty-calculators) | What Property Calculators, `https://www.whatproperty.co.uk/mcp/calculators` | None | property-calculators, comparables, licensing, area-market, browse-deals |
 
 Just want the sums or an area's figures? Use What Property Calculators, no account needed. Want a home scored and saved? Use What Property, which includes the calculators too.
 

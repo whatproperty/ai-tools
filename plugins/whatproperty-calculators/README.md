@@ -10,9 +10,11 @@ What Property's own promotion: where a result suggests checking a home in full o
 
 It adds the What Property Calculators MCP server (`https://www.whatproperty.co.uk/mcp/calculators`) and these skills:
 
-- **browse-deals**: Show UK homes for sale that What Property's daily listings scan has already checked in full and scored Pursue, by place, strategy and budget, from its public deal directory. Use when the user asks for property deals, investment properties or below-market homes for sale, or what deals there are in a place.
 - **property-calculators**: Work out UK property investment sums with What Property's free calculators: stamp duty, LBTT and LTT, buying costs, buy-to-let mortgages, bridging and refinancing, yields and returns, works, offers and developments, or score a deal's figures as a buy-to-let, HMO, flip, BRRR or serviced accommodation. Use when the user asks to calculate or work out the figures on a property or deal.
+- **comparables**: See comparable sales for a UK home and what they say it is worth, with What Property: sales near it matched on type, floor area and build era, its own last sale and its street's sales. Use when the user asks for comparables, comps, sold prices near a home, or what a home is worth.
+- **licensing**: Check the landlord rules for a UK postcode with What Property: selective licensing and its fee, HMO Article 4, HMO licensing, landlord registration in Scotland, Wales and Northern Ireland, short-let rules, and flood zones and planning constraints. Use when the user asks whether a home needs a licence, can be an HMO, or is in a flood zone or conservation area.
 - **area-market**: Research a UK area's property market with What Property's Market Atlas: prices by type, rents by bedrooms, yields, price growth, towns and postcode districts, the housing allowance and landlord rules, or rank councils on one figure. Use when the user asks about house prices, rents, yields or the market in a place, or where to invest.
+- **browse-deals**: Show UK homes for sale that What Property's daily listings scan has already checked in full and scored Pursue, by place, strategy and budget, from its public deal directory. Use when the user asks for property deals, investment properties or below-market homes for sale, or what deals there are in a place.
 
 ## Install
 
