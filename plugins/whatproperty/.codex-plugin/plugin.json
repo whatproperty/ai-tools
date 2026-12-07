@@ -1,6 +1,6 @@
 {
   "name": "whatproperty",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Check UK property deals with What Property: score a home from a listing link or the facts, find homes for sale by what you want them to do, research an area, and ask about your saved checks.",
   "author": {
     "name": "What Property",
@@ -40,7 +40,7 @@
       "What are rents and yields like in Leeds for a 2-bed flat?"
     ],
     "brandColor": "#131A1F",
-    "composerIcon": "./assets/logo.png",
-    "logo": "./assets/logo.png"
+    "composerIcon": "./assets/logo.svg",
+    "logo": "./assets/logo.svg"
   }
 }
