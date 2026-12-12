@@ -25,13 +25,14 @@ Finds and scores UK property deals (BTL, HMO, flip, BRRR, SA): search for homes 
 | Check a deal | `run_check`, `reanalyse_check`, `list_checks`, `get_check`, `get_check_image`, `get_report`, `share_check` |
 | Research an area | `area_market`, `rank_areas`, `comparables`, `sold_prices`, `epc_lookup`, `licensing_rules`, `site_constraints` |
 | Run the numbers | `list_calculators`, `run_calculator` |
+| Share a deal | `make_deal_image` |
 | Your account | `get_account` |
 
 A free account has three checks from AI tools. `run_check`, `reanalyse_check` and a `find_deals` search that finds homes each use a credit, and the assistant says so before it runs one; every other tool is free.
 
 ### What Property Calculators
 
-`https://www.whatproperty.co.uk/mcp/calculators`, with no sign-in and nothing saved.
+`https://www.whatproperty.co.uk/mcp/calculators`, with no sign-in. Nothing is saved but the deal images you make.
 
 Free UK property calculators, checked deals, and house prices, rents and yields by area. No sign-in. Work out stamp duty, LBTT and LTT, buying costs, buy-to-let mortgages, bridging and refinancing, yields and returns, works and offers, or score a deal's own figures as a buy-to-let, HMO, flip, BRRR or serviced accommodation. Ask about any UK council, town or postcode's prices, rents, yields and landlord rules from What Property's Market Atlas, built on open government data.
 
@@ -40,6 +41,7 @@ Free UK property calculators, checked deals, and house prices, rents and yields 
 | Run the numbers | `list_calculators`, `run_calculator` |
 | Research an area | `area_market`, `rank_areas`, `sold_prices`, `epc_lookup`, `licensing_rules`, `site_constraints` |
 | Find homes | `browse_deals` |
+| Share a deal | `make_deal_image` |
 
 ## Use them
 

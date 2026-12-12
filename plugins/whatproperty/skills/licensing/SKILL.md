@@ -3,11 +3,9 @@ name: licensing
 description: "Check the landlord rules for a UK postcode with What Property: selective licensing and its fee, HMO Article 4, HMO licensing, landlord registration in Scotland, Wales and Northern Ireland, short-let rules, and flood zones and planning constraints. Use when the user asks whether a home needs a licence, can be an HMO, or is in a flood zone or conservation area."
 ---
 
-<!-- Written by `pnpm run ai-tools:sync` from src/lib/mcp-prompts.ts. Edit it there. -->
-
 # Check landlord rules
 
-This uses the What Property MCP server (whatproperty). The What Property plugin adds it: sign in the first time it asks (in Claude Code, run /mcp). Anywhere else, connect What Property first on its AI tools page: https://www.whatproperty.co.uk/ai-tools
+This uses the What Property MCP server (whatproperty). The What Property plugin adds it: sign in to What Property the first time it asks. Anywhere else, connect What Property first from the AI tools page on its website.
 
 Check the landlord rules for a UK home with What Property. It is free and uses no credits.
 
