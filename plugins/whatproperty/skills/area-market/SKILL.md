@@ -3,11 +3,9 @@ name: area-market
 description: "Research a UK area's property market with What Property's Market Atlas: prices by type, rents by bedrooms, yields, price growth, towns and postcode districts, the housing allowance and landlord rules, or rank councils on one figure. Use when the user asks about house prices, rents, yields or the market in a place, or where to invest."
 ---
 
-<!-- Written by `pnpm run ai-tools:sync` from src/lib/mcp-prompts.ts. Edit it there. -->
-
 # Research an area
 
-This uses the What Property MCP server (whatproperty). The What Property plugin adds it: sign in the first time it asks (in Claude Code, run /mcp). Anywhere else, connect What Property first on its AI tools page: https://www.whatproperty.co.uk/ai-tools
+This uses the What Property MCP server (whatproperty). The What Property plugin adds it: sign in to What Property the first time it asks. Anywhere else, connect What Property first from the AI tools page on its website.
 
 Tell me about a UK area's property market with What Property's Market Atlas. It is free and uses no credits.
 

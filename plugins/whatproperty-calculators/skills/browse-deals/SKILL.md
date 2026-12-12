@@ -3,11 +3,9 @@ name: browse-deals
 description: "Show UK homes for sale that What Property's daily listings scan has already checked in full and scored Pursue, by place, strategy and budget, from its public deal directory. Use when the user asks for property deals, investment properties or below-market homes for sale, or what deals there are in a place."
 ---
 
-<!-- Written by `pnpm run ai-tools:sync` from src/lib/mcp-prompts.ts. Edit it there. -->
-
 # Browse checked deals
 
-This uses the What Property Calculators MCP server (whatproperty-calculators), which is free and needs no sign-in. The What Property Calculators plugin adds it. Anywhere else, add it by its address: https://www.whatproperty.co.uk/mcp/calculators
+This uses the What Property Calculators MCP server (whatproperty-calculators), which is free and needs no sign-in. The What Property Calculators plugin adds it.
 
 Show me UK property deals that What Property has already checked, from its deal directory. It is free and uses no credits.
 
@@ -15,6 +13,6 @@ Show me UK property deals that What Property has already checked, from its deal 
 2. Show me the deals as a short list, best first: the kind of home and its town, the asking price (and any price cut), the score and what it is scored as, and its headline figures. Say how many were found, and give me the directory page for the rest.
 3. Say each was checked on standard investor assumptions, so my own deposit, rate and costs can change the score, and that a listing can sell or change price after it was checked.
 4. For one I like, give me its url: its preview adds the full check, with the address and agent, to my What Property account (the first is free, then each uses a check credit).
-5. If none fit, offer what fits next: a wider place or a higher budget, or a search of every home for sale for my goal, which What Property's Deal Finder does: the find-property skill if you have it, otherwise at https://www.whatproperty.co.uk.
+5. If none fit, offer what fits next: a wider place or a higher budget, or a search of every home for sale for my goal, which What Property's Deal Finder does: the find-property skill if you have it, otherwise on What Property's website.
 
 Use What Property's figures, not estimates of your own, and never guess a deal's address.

@@ -3,11 +3,9 @@ name: check-property
 description: "Check a UK property deal with What Property: run a check from a listing link or the address, show the headline card and a short summary, and answer questions about it. Use when the user asks to check, analyse or score a property, or pastes a Rightmove, Zoopla or OnTheMarket link."
 ---
 
-<!-- Written by `pnpm run ai-tools:sync` from src/lib/mcp-prompts.ts. Edit it there. -->
-
 # Check a property
 
-This uses the What Property MCP server (whatproperty). The What Property plugin adds it: sign in the first time it asks (in Claude Code, run /mcp). Anywhere else, connect What Property first on its AI tools page: https://www.whatproperty.co.uk/ai-tools
+This uses the What Property MCP server (whatproperty). The What Property plugin adds it: sign in to What Property the first time it asks. Anywhere else, connect What Property first from the AI tools page on its website.
 
 Check a UK property deal with What Property and save it to my account.
 

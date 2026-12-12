@@ -3,11 +3,9 @@ name: find-property
 description: "Find UK homes for sale that fit what the user wants a property to do, with What Property's Deal Finder: search in plain words by goal, place, budget and bedrooms, see the homes ranked and tested, and check the best. Use when the user asks to find, search for or suggest a property or deal to buy."
 ---
 
-<!-- Written by `pnpm run ai-tools:sync` from src/lib/mcp-prompts.ts. Edit it there. -->
-
 # Find a property
 
-This uses the What Property MCP server (whatproperty). The What Property plugin adds it: sign in the first time it asks (in Claude Code, run /mcp). Anywhere else, connect What Property first on its AI tools page: https://www.whatproperty.co.uk/ai-tools
+This uses the What Property MCP server (whatproperty). The What Property plugin adds it: sign in to What Property the first time it asks. Anywhere else, connect What Property first from the AI tools page on its website.
 
 Find homes for sale that fit what I want a property to do, with What Property's Deal Finder.
 

@@ -1,10 +1,9 @@
 {
   "name": "whatproperty-calculators",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "Free UK property calculators, checked deals, and house prices, rents and yields by area. No sign-in.",
   "author": {
     "name": "What Property",
-    "email": "support@whatproperty.co.uk",
     "url": "https://www.whatproperty.co.uk"
   },
   "homepage": "https://www.whatproperty.co.uk/calculators",
