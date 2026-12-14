@@ -28,7 +28,7 @@ In Claude Code:
 
 For Cursor, Codex and other tools, see the [repository's README](../../README.md).
 
-Just want the sums or an area's figures? Use What Property Calculators, no account needed. Want a home scored and saved? Use What Property, which includes the calculators too. The other plugin in this repository is `whatproperty` (What Property).
+Use What Property Calculators to browse checked deals, research an area and run calculations without signing in. Connect What Property to check a listing, compare saved deals or review documents too. The other plugin in this repository is `whatproperty` (What Property).
 
 - Website: https://www.whatproperty.co.uk/calculators
 - Documentation: https://www.whatproperty.co.uk/docs/mcp

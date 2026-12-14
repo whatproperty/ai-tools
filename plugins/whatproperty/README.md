@@ -11,6 +11,8 @@ It adds the What Property MCP server (`https://www.whatproperty.co.uk/mcp`) and 
 - **check-property**: Check a UK property deal with What Property: run a check from a listing link or the address, show the headline card and a short summary, and answer questions about it. Use when the user asks to check, analyse or score a property, or pastes a Rightmove, Zoopla or OnTheMarket link.
 - **find-property**: Find UK homes for sale that fit what the user wants a property to do, with What Property's Deal Finder: search in plain words by goal, place, budget and bedrooms, see the homes ranked and tested, and check the best. Use when the user asks to find, search for or suggest a property or deal to buy.
 - **area-market**: Research a UK area's property market with What Property's Market Atlas: prices by type, rents by bedrooms, yields, price growth, towns and postcode districts, the housing allowance and landlord rules, or rank councils on one figure. Use when the user asks about house prices, rents, yields or the market in a place, or where to invest.
+- **verify-deal**: Challenge the rent, refurbishment, fees, end value and returns in a UK buy-to-let, flip or BRRR advert, screenshot or deal pack against a saved What Property check.
+- **review-documents**: Review a UK auction pack, lease, survey or management accounts for risks and extra costs. Test their impact on a completed What Property check.
 - **comparables**: See comparable sales for a UK home and what they say it is worth, with What Property: sales near it matched on type, floor area and build era, its own last sale and its street's sales. Use when the user asks for comparables, comps, sold prices near a home, or what a home is worth.
 - **licensing**: Check the landlord rules for a UK postcode with What Property: selective licensing and its fee, HMO Article 4, HMO licensing, landlord registration in Scotland, Wales and Northern Ireland, short-let rules, and flood zones and planning constraints. Use when the user asks whether a home needs a licence, can be an HMO, or is in a flood zone or conservation area.
 - **browse-deals**: Show UK homes for sale that What Property's daily listings scan has already checked in full and scored Pursue, by place, strategy and budget, from its public deal directory. Use when the user asks for property deals, investment properties or below-market homes for sale, or what deals there are in a place.
@@ -26,7 +28,7 @@ In Claude Code:
 
 Then run `/mcp` and sign in to What Property when it asks. For Cursor, Codex and other tools, see the [repository's README](../../README.md).
 
-Just want the sums or an area's figures? Use What Property Calculators, no account needed. Want a home scored and saved? Use What Property, which includes the calculators too. The other plugin in this repository is `whatproperty-calculators` (What Property Calculators).
+Use What Property Calculators to browse checked deals, research an area and run calculations without signing in. Connect What Property to check a listing, compare saved deals or review documents too. The other plugin in this repository is `whatproperty-calculators` (What Property Calculators).
 
 - Website: https://www.whatproperty.co.uk/ai-assistants
 - Documentation: https://www.whatproperty.co.uk/docs/mcp

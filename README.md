@@ -4,10 +4,10 @@ Plugins and MCP servers for [What Property](https://www.whatproperty.co.uk), the
 
 | Plugin | MCP server | Sign-in | Skills |
 | --- | --- | --- | --- |
-| [`whatproperty`](plugins/whatproperty) | What Property, `https://www.whatproperty.co.uk/mcp` | Your What Property account (OAuth); 3 free checks | check-property, find-property, area-market, comparables, licensing, browse-deals, property-calculators |
+| [`whatproperty`](plugins/whatproperty) | What Property, `https://www.whatproperty.co.uk/mcp` | Your What Property account (OAuth); 3 free checks | check-property, find-property, area-market, verify-deal, review-documents, comparables, licensing, browse-deals, property-calculators |
 | [`whatproperty-calculators`](plugins/whatproperty-calculators) | What Property Calculators, `https://www.whatproperty.co.uk/mcp/calculators` | None | property-calculators, comparables, licensing, area-market, browse-deals |
 
-Just want the sums or an area's figures? Use What Property Calculators, no account needed. Want a home scored and saved? Use What Property, which includes the calculators too.
+Use What Property Calculators to browse checked deals, research an area and run calculations without signing in. Connect What Property to check a listing, compare saved deals or review documents too.
 
 ## The MCP servers
 
@@ -21,8 +21,10 @@ Finds and scores UK property deals (BTL, HMO, flip, BRRR, SA): search for homes 
 
 | For | Tools |
 | --- | --- |
+| Your deal steps | `record_deal_step`, `list_deal_steps` |
+| Your buying brief | `get_buying_brief`, `save_buying_brief` |
 | Find homes | `find_deals`, `browse_deals`, `nearby_listings`, `find_address` |
-| Check a deal | `run_check`, `reanalyse_check`, `list_checks`, `get_check`, `get_check_image`, `get_report`, `share_check` |
+| Check a deal | `run_check`, `reanalyse_check`, `list_checks`, `get_check`, `compare_checks`, `verify_deal`, `review_documents`, `model_scenario`, `calculate_offer`, `get_check_image`, `get_report`, `share_check` |
 | Research an area | `area_market`, `rank_areas`, `comparables`, `sold_prices`, `epc_lookup`, `licensing_rules`, `site_constraints` |
 | Run the numbers | `list_calculators`, `run_calculator` |
 | Share a deal | `make_deal_image` |
