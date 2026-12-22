@@ -6,7 +6,11 @@ It signs in with your What Property account (OAuth, the first time a tool is use
 
 What Property's own promotion: when an account's free checks are used, or a tool is on a paid plan, the reply says so and links to What Property's free trial and plans. There are no affiliate links or third-party adverts.
 
-It adds the What Property MCP server (`https://www.whatproperty.co.uk/mcp`) and these skills:
+## What it connects to
+
+The plugin holds skills written in plain text and the address of one server, the What Property MCP server (https://www.whatproperty.co.uk/mcp), which What Property runs. It has no scripts, hooks or local programs, and installs nothing else. Claude asks you to sign in to What Property the first time it uses the server.
+
+## Skills
 
 - **check-property**: Check a UK property deal with What Property: run a check from a listing link or the address, show the headline card and a short summary, and answer questions about it. Use when the user asks to check, analyse or score a property, or pastes a Rightmove, Zoopla or OnTheMarket link.
 - **find-property**: Find UK homes for sale that fit what the user wants a property to do, with What Property's Deal Finder: search in plain words by goal, place, budget and bedrooms, see the homes ranked and tested, and check the best. Use when the user asks to find, search for or suggest a property or deal to buy.
@@ -19,20 +23,10 @@ It adds the What Property MCP server (`https://www.whatproperty.co.uk/mcp`) and 
 - **my-deals**: Show the checked deals on What Property that fit the user's saved buying brief, and which are new since they last looked. Use when the user asks what deals there are for them, what is new today or since a day, or for their matches.
 - **property-calculators**: Work out UK property investment sums with What Property's free calculators: stamp duty, LBTT and LTT, buying costs, buy-to-let mortgages, bridging and refinancing, yields and returns, works, offers and developments, or score a deal's figures as a buy-to-let, HMO, flip, BRRR or serviced accommodation. Use when the user asks to calculate or work out the figures on a property or deal.
 
-## Install
+## Links
 
-In Claude Code:
-
-```
-/plugin install whatproperty --marketplace whatproperty/ai-tools
-```
-
-Then run `/mcp` and sign in to What Property when it asks. For Cursor, Codex and other tools, see the [repository's README](../../README.md).
-
-Use What Property Calculators to browse checked deals, research an area and run calculations without signing in. Connect What Property to check a listing, compare saved deals or review documents too. The other plugin in this repository is `whatproperty-calculators` (What Property Calculators).
-
-- Website: https://www.whatproperty.co.uk/ai-assistants
-- Documentation: https://www.whatproperty.co.uk/docs/mcp
-- Privacy policy: https://www.whatproperty.co.uk/privacy
-- Terms: https://www.whatproperty.co.uk/terms
-- Support: support@whatproperty.co.uk
+- [Website](https://www.whatproperty.co.uk/ai-assistants)
+- [Documentation](https://www.whatproperty.co.uk/docs/mcp)
+- [Privacy policy](https://www.whatproperty.co.uk/privacy)
+- [Terms](https://www.whatproperty.co.uk/terms)
+- [Support](https://www.whatproperty.co.uk/contact)

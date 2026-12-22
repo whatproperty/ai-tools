@@ -10,7 +10,11 @@ Nothing about you is kept, and nothing is saved but the deal images you ask for,
 
 What Property's own promotion: where a result suggests checking a home in full or searching every home for sale, it names What Property's own service, which has a free account and paid plans, and a deal's link opens its preview on What Property's website. There are no affiliate links or third-party adverts.
 
-It adds the What Property Calculators MCP server (`https://www.whatproperty.co.uk/mcp/calculators`) and these skills:
+## What it connects to
+
+The plugin holds skills written in plain text and the address of one server, the What Property Calculators MCP server (https://www.whatproperty.co.uk/mcp/calculators), which What Property runs. It has no scripts, hooks or local programs, and installs nothing else. The server needs no sign-in.
+
+## Skills
 
 - **property-calculators**: Work out UK property investment sums with What Property's free calculators: stamp duty, LBTT and LTT, buying costs, buy-to-let mortgages, bridging and refinancing, yields and returns, works, offers and developments, or score a deal's figures as a buy-to-let, HMO, flip, BRRR or serviced accommodation. Use when the user asks to calculate or work out the figures on a property or deal.
 - **comparables**: See comparable sales for a UK home and what they say it is worth, with What Property: sales near it matched on type, floor area and build era, its own last sale and its street's sales. Use when the user asks for comparables, comps, sold prices near a home, or what a home is worth.
@@ -18,20 +22,10 @@ It adds the What Property Calculators MCP server (`https://www.whatproperty.co.u
 - **area-market**: Research a UK area's property market with What Property's Market Atlas: prices by type, rents by bedrooms, yields, price growth, towns and postcode districts, the housing allowance and landlord rules, or rank councils on one figure. Use when the user asks about house prices, rents, yields or the market in a place, or where to invest.
 - **browse-deals**: Show UK homes for sale that What Property's daily listings scan has already checked in full and scored Pursue, by place, strategy and budget, from its public deal directory. Use when the user asks for property deals, investment properties or below-market homes for sale, or what deals there are in a place.
 
-## Install
+## Links
 
-In Claude Code:
-
-```
-/plugin install whatproperty-calculators --marketplace whatproperty/ai-tools
-```
-
-For Cursor, Codex and other tools, see the [repository's README](../../README.md).
-
-Use What Property Calculators to browse checked deals, research an area and run calculations without signing in. Connect What Property to check a listing, compare saved deals or review documents too. The other plugin in this repository is `whatproperty` (What Property).
-
-- Website: https://www.whatproperty.co.uk/calculators
-- Documentation: https://www.whatproperty.co.uk/docs/mcp
-- Privacy policy: https://www.whatproperty.co.uk/privacy
-- Terms: https://www.whatproperty.co.uk/terms
-- Support: support@whatproperty.co.uk
+- [Website](https://www.whatproperty.co.uk/calculators)
+- [Documentation](https://www.whatproperty.co.uk/docs/mcp)
+- [Privacy policy](https://www.whatproperty.co.uk/privacy)
+- [Terms](https://www.whatproperty.co.uk/terms)
+- [Support](https://www.whatproperty.co.uk/contact)
